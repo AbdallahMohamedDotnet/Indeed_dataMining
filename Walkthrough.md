@@ -29,3 +29,6 @@ Apriori counts single items and builds larger sets from frequent subsets. A set 
 
 ## 6. Discuss limitations
 Successive observations in one sector are related. These descriptive rules do not prove causation. Inflation, hours, occupation and workforce composition may affect salary comparisons. A useful extension would test several thresholds on earlier validation years, keeping the final test years untouched. A separate dataset with advertised pay and locations would support comparisons between individual job postings.
+
+## 7. Demonstrate an individual field
+Switch Job field to Information and communication, then choose 2025. The average was 42,765 vacancies per quarter and about €79,192 annual pay per employee including part-time workers. Scroll to the separate model comparison and the association rules. The model results always cover 2023–2025. Change to Construction to compare sectors, then reset both selectors to the national view and 2012–2025. The sector analysis covers whole industries, not individual developer titles.

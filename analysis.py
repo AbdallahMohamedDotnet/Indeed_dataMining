@@ -195,4 +195,57 @@ rows=annual[["open_posts","salary_eur"]].copy()
 rows.loc["2012–2025"]=rows.mean()
 html=html.replace("@indeed",indeed_table)
 html=html.replace("@data",rows.to_json(orient="index"))
+# Each sector gets its own models and Apriori transactions. Pay is descriptive only.
+from sklearn.base import clone
+wages, employees = [json.loads((ROOT/"data"/file).read_text())
+                    for file in ("nama_10_a64.json", "nama_10_a64_e.json")]
+fields = {}
+field_predictions = []
+field_rules = []
+field_years = []
+for code, sector_name in zip("ABCDEFGHIJKLMNOPQRS", names):
+    panel_s = panel[panel.sector == sector_name]
+    annual_s = panel_s.groupby(panel_s.period.str[:4])[["posts","rate"]].mean()
+    # Millions of euros divided by thousands of people.
+    wage_total = series(wages, freq="A", unit="CP_MEUR", nace_r2=code, na_item="D11")
+    people = series(employees, freq="A", unit="THS_PER", nace_r2=code, na_item="SAL_DC")
+    annual_s["pay"] = wage_total * 1000 / people
+    field_years.append(annual_s.assign(sector=sector_name).rename_axis("year").reset_index())
+
+    mask = sample.sector == sector_name
+    fit, holdout = mask & train, mask & ~train
+    forecasts = test.loc[test.sector == sector_name].copy()
+    scores = {}
+    for key, estimator in [("KNN", KNeighborsClassifier(7)),
+                           ("Forest", RandomForestClassifier(n_estimators=200, random_state=42))]:
+        pipeline = make_pipeline(clone(preprocess), estimator)
+        pipeline.fit(X[fit], y[fit])
+        forecasts[key] = pipeline.predict(X[holdout])
+    field_predictions.append(forecasts)
+    for key in ["Persistence","KNN","Forest"]:
+        scores[key] = confusion_matrix(forecasts.actual, forecasts[key], labels=[0,1]).ravel().tolist()
+
+    # Drop the constant sector item before mining within one field.
+    local = [basket - {sector_name} for basket in baskets if sector_name in basket]
+    items = apriori(local)
+    found = []
+    for pair in items:
+        if len(pair) < 2:
+            continue
+        for item in pair:
+            left = pair - {item}
+            confidence = items[pair] / items[left]
+            lift = confidence / items[frozenset([item])]
+            if confidence >= .65 and lift > 1 + 1e-10:
+                found.append([label(left), item, items[pair], confidence, lift])
+    found.sort(key=lambda r: (-r[-1],r[0],r[1]))
+    field_rules.extend([[sector_name]+r for r in found])
+    fields[sector_name] = dict(years=annual_s.to_dict("index"), scores=scores,
+                               rules=found, train_high=int(y[fit].sum()))
+pd.concat(field_years).to_csv(OUT/"field_annual.csv",index=False)
+pd.concat(field_predictions).to_csv(OUT/"field_predictions.csv",index=False)
+pd.DataFrame(field_rules,columns=["sector","if","then","support","confidence","lift"]).to_csv(
+    OUT/"field_rules.csv",index=False)
+html = html.replace("@fields",json.dumps(fields,allow_nan=False))
+
 (ROOT/"Dashboard.html").write_text(html,encoding="utf-8")

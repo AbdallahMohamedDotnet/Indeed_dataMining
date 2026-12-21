@@ -2,13 +2,25 @@
 <title>Germany • Vacancies and salaries</title>
 <style>
 body{margin:0;background:#f3f5f2;color:#122e43;font:17px/1.5 system-ui}header{background:#122e43;color:white}main,article{max-width:990px;margin:auto;padding:32px 5%}h1,h2{letter-spacing:-.035em;line-height:1.12}h1{font-size:clamp(34px,5vw,58px);margin:15px 0}small,header label{color:#94e9d8}select{font:inherit;padding:5px 10px;border-radius:6px;margin-left:10px}aside{display:flex;gap:8%;flex-wrap:wrap}strong{font-size:38px;display:block;color:#94e9d8}section{background:white;padding:3%;margin-bottom:24px;break-inside:avoid}img{width:100%}a{color:#00675c}td,th{text-align:left;padding:8px;border-bottom:1px solid #ddd}table{width:100%;font-size:clamp(12px,2vw,17px)}h2{font-size:29px;margin:6px 0 14px}
+[hidden]{display:none!important}
+.filters,.plots{display:flex;gap:22px;flex-wrap:wrap}.filters label{display:grid;gap:6px;max-width:100%;min-width:0}
+select{margin:0;width:100%;min-width:0;background:white;color:#122e43;padding:9px}
+.plots>div{flex:1;min-width:min(300px,100%)}
+.bar{font-size:14px;display:grid;grid-template-columns:44px 1fr 80px;align-items:center;padding:4px}
+.bar b{text-align:right}.bar i{display:block;background:#00796e;height:12px;border-radius:2px}
+.chosen{background:#fff0df}.chosen i{background:#bb4928}
+.scroll{overflow-x:auto}.scroll table{min-width:520px}
+aside{gap:15px 5%}h2{overflow-wrap:anywhere}
 </style>
 <header><article><small>DATA MINING PRACTICAL &nbsp; / &nbsp; GERMANY &nbsp; / &nbsp; 2012–2025</small>
 <h1>Job vacancies and salaries</h1>abdallah mohamed abdallah &nbsp; · &nbsp; 231050127
-<p><label>Year for the averages <select id="year"></select></label></p>
-<aside aria-live="polite"><div><strong id="jobs"></strong>Average open positions per quarter</div><div><strong id="salary"></strong>Average annual full-time adjusted salary</div></aside>
-<p>Eurostat counts open positions and measures pay for employees separately. Vacancies do not tell us how many offers employers made or what pay they advertised.</p></article></header>
-<main><nav style="margin-bottom:24px"><a href="Presentation.pdf">Presentation PDF</a> · <a href="data/">Source datasets</a> · <a href="results/">Analysis results</a> · <a href="Walkthrough.md" download>Download study guide</a></nav><section><h2>Job advertisements on Indeed Germany</h2>
+<p class="filters"><label>Job field<select id="field"><option value="">All fields · Germany</option></select></label>
+<label>Year for the averages<select id="year"></select></label></p>
+<aside aria-live="polite"><div><strong id="jobs"></strong>Average open positions per quarter</div>
+<div id="rateBox" hidden><strong id="rate"></strong>Mean vacancy rate</div>
+<div><strong id="salary"></strong><span id="payLabel"></span></div></aside>
+<p id="scope"></p></article></header>
+<main><nav style="margin-bottom:24px"><a href="Presentation.pdf">Presentation PDF</a> · <a href="data/">Source datasets</a> · <a href="results/">Analysis results</a> · <a href="Walkthrough.md" download>Download study guide</a></nav><div id="detail" hidden></div><div id="national"><section><h2>Job advertisements on Indeed Germany</h2>
 <p>Indeed’s postings index fell from 164.8 in 2022 to 119.8 in 2025. Advertised pay still rose, but average year-over-year growth slowed from 6.6% to 3.0%.</p>
 @indeed
 <p>The index averages daily seasonally adjusted postings relative to 1 February 2020 (100). Wage growth averages monthly year-over-year changes in advertised pay. These measures cover 2021–2025 independently of the year selector.</p>
@@ -24,10 +36,70 @@ body{margin:0;background:#f3f5f2;color:#122e43;font:17px/1.5 system-ui}header{ba
 <tr><td>Construction</td><td>51/55</td><td>4.88%</td><td>92.7%</td><td>2.71</td></tr>
 <tr><td>Hospitality</td><td>50/55</td><td>4.78%</td><td>90.9%</td><td>2.66</td></tr></table>
 <p>Support measures the share of all transactions matching both conditions. Confidence measures the share within a sector. Lift divides confidence by the overall high rate.</p></section>
-Eurostat Germany &nbsp; <a href="https://ec.europa.eu/eurostat/databrowser/view/jvs_q_nace2/default/table?lang=en">Vacancies</a> · <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en">Salaries</a></main>
+</div>Eurostat Germany &nbsp; <a href="https://ec.europa.eu/eurostat/databrowser/view/jvs_q_nace2/default/table?lang=en">Vacancies</a> · <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en">Salaries</a></main>
 <script>
-const data=@data,select=document.getElementById('year');
-for(const y of Object.keys(data).reverse())select.add(new Option(y,y));
-function show(){const row=data[select.value];document.getElementById('jobs').textContent=Math.round(row.open_posts).toLocaleString('en-US');document.getElementById('salary').textContent='€'+Math.round(row.salary_eur).toLocaleString('en-US')}
-select.onchange=show;show()
+const data=@data, fields=@fields;
+const byId=id=>document.getElementById(id);
+const year=byId('year'),field=byId('field');
+for(const y of Object.keys(data).reverse())year.add(new Option(y,y));
+for(const name of Object.keys(fields))field.add(new Option(name,name));
+const num=x=>Math.round(x).toLocaleString('en-US');
+const pct=x=>(x*100).toFixed(1)+'%';
+function table(headers,rows){
+ return '<div class="scroll"><table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join('')+
+ '</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function chart(rows,key,title,format){
+ const max=Math.max(...rows.map(r=>r[key]));
+ return '<div><h3>'+title+'</h3>'+rows.map(r=>
+  '<div class="bar '+(year.value===r.year?'chosen':'')+'"><span>'+r.year+
+  '</span><span><i style="width:'+100*r[key]/max+'%"></i></span><b>'+format(r[key])+'</b></div>'
+ ).join('')+'</div>';
+}
+function show(){
+ const f=fields[field.value];
+ byId('national').hidden=!!f;
+ byId('detail').hidden=!f;
+ byId('rateBox').hidden=!f;
+ byId('payLabel').textContent=f?'Annual pay per employee':'Annual full-time adjusted salary';
+ byId('scope').textContent=f?'Sector pay includes part-time employees. The national headline uses full-time adjusted pay. Neither figure measures advertised salaries.':'Eurostat measures open positions and employee pay separately. These figures do not describe individual job offers.';
+ if(!f){
+  byId('jobs').textContent=num(data[year.value].open_posts);
+  byId('salary').textContent='€'+num(data[year.value].salary_eur);
+  return;
+ }
+ const rows=Object.entries(f.years).map(([year,r])=>({year,...r}));
+ const mean=k=>rows.reduce((a,r)=>a+r[k],0)/rows.length;
+ const selected=f.years[year.value]||{posts:mean('posts'),pay:mean('pay'),rate:mean('rate')};
+ byId('jobs').textContent=num(selected.posts);
+ byId('salary').textContent='€'+num(selected.pay);
+ byId('rate').textContent=selected.rate.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
+ const peak=rows.reduce((a,b)=>a.posts>b.posts?a:b);
+ const scores=Object.entries(f.scores).map(([key,[tn,fp,fn,tp]])=>[
+  {Persistence:'Repeat current class',KNN:'KNN',Forest:'Random forest'}[key],
+  pct((tn+tp)/12),tn,fp,fn,tp]);
+ const rules=f.rules.map(([a,b,s,c,l])=>[a,b,pct(s),pct(c),l.toFixed(2)]);
+ const highs=f.scores.KNN[2]+f.scores.KNN[3];
+ byId('detail').innerHTML=`
+ <section><h2>${field.value}</h2>
+ Average vacancies peaked in ${peak.year} at ${num(peak.posts)} open posts per quarter.
+ <div class="plots">${chart(rows,'posts','Average vacancies',num)}${chart(rows,'pay','Annual pay per employee',x=>'€'+num(x))}</div>
+ <p>Choose a year to highlight it in both charts. Each bar starts at zero. Pay divides total wages by employees in the same field and year.</p>
+ <a id="export" download="Germany-${field.value}.csv">Download this field’s annual data</a>
+ </section>
+ <section><h2>Next-quarter vacancy predictions</h2>
+ <p>Each model trained on 43 cases in ${field.value} through 2022. A high vacancy rate means at least 3%. The training set had ${f.train_high} high quarters and the 2023–2025 test set had ${highs} out of 12.</p>
+ ${table(['Method','Accuracy','Correct low','False alarms','Missed high','Correct high'],scores)}
+ <p>${[0,43].includes(f.train_high)?'Only one class appeared in training, so the models can predict only that class. ':''}With 12 test cases, one result changes accuracy by 8.3 percentage points. Compare each model with repeating the current class.</p>
+ <a href="results/field_predictions.csv" download>Test predictions for all fields</a></section>
+ <section><h2>Apriori patterns in ${field.value}</h2>
+ <p>Each of the 55 quarters records the calendar quarter, vacancy class and direction of change. These rules describe the same quarter. Minimum support is 4%, minimum confidence is 65% and lift must exceed 1.</p>
+ ${rules.length?table(['If','Then','Support','Confidence','Lift'],rules.slice(0,3)):'No rules met these thresholds.'}
+ ${rules.length?'<p>In '+rules[0][3]+' of quarters matching “'+rules[0][0]+'”, the outcome was “'+rules[0][1]+'”. That outcome was '+rules[0][4]+' times as common as in the field overall.</p>':''}
+ <a href="results/field_rules.csv" download>All qualifying rules by field</a></section>
+ <p>Eurostat Germany · <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64/default/table?lang=en">Wages</a> · <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_e/default/table?lang=en">Employees</a></p>`;
+ const csv=['sector,year,mean_open_posts,mean_vacancy_rate_pct,annual_pay_eur',...rows.map(r=>[field.value,r.year,r.posts,r.rate.toFixed(3),r.pay.toFixed(2)].join(','))].join('\r\n');
+ byId('export').href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv);
+}
+year.onchange=field.onchange=show;show();
 </script></html>

@@ -1,7 +1,15 @@
 # Job vacancies and salaries in Germany
 abdallah mohamed abdallah · 231050127 · Data Mining practical
 
-Open Dashboard.html in a browser. It works offline. Select a year to change the two averages. The charts keep the full period for comparison. Open Presentation.pdf for the talk.
+Open Dashboard.html in a browser. It works offline. Select a year to change the headline averages. The charts keep the full period for comparison. Open Presentation.pdf for the talk.
+
+## Filter by job field
+
+Choose **Job field** to switch between Germany and any of 19 NACE sectors. **Year for the averages** updates the headline figures and highlights the matching bars. The sector CSV button downloads all 14 years. Choose **All fields · Germany** for the original national analysis, Indeed tables and pooled models.
+
+Field pay includes part-time employees. Each annual amount equals Eurostat wages and salaries (D11, current million euros) divided by domestic employees (SAL_DC, thousands of people), times 1,000. These national accounts estimates differ from the full-time adjusted national salary. The overall field view averages the 14 annual figures equally. Do not interpret them as advertised salaries. The two new input files come from [Eurostat wages](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&na_item=D11&unit=CP_MEUR&sinceTimePeriod=2012) and [Eurostat employees](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&na_item=SAL_DC&unit=THS_PER&sinceTimePeriod=2012).
+
+For each field, analysis.py independently fits KNN and random forest on 43 training cases and evaluates 12 later quarters. The year selector leaves those dates fixed. Pay stays out of forecasting. A one-class training set can only predict its observed class. Compare accuracy with the unchanged-class baseline. Apriori uses 55 transactions per field after removing the constant sector item. It shows up to three rules with the highest lift and a single outcome. See results/field_annual.csv, field_predictions.csv and field_rules.csv for the complete outputs. The presentation describes the original national analysis.
 
 ## Start with Docker Compose
 
@@ -27,7 +35,7 @@ Use Python 3.11 or 3.12. Extract the ZIP first. In the Germany folder, run
 On Windows replace the activation command with .venv\Scripts\activate.bat in Command Prompt. The included results require no installation. The script rebuilds the data outputs, charts and HTML. The presentation and the text in template.html describe the supplied snapshot. Update those manually if the inputs or model settings change.
 
 ## Sources and units
-Eurostat, European Commission. The two JSON files in data/ preserve the original API responses, including dimension labels and update dates.
+Eurostat, European Commission. The original two JSON files in data/ preserve the original API responses, including dimension labels and update dates.
 
 - [Quarterly job vacancy statistics](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_nace2?geo=DE&sinceTimePeriod=2012). Germany, all employer sizes, unadjusted. JOBVAC counts open posts. JVR is 100 × vacancies / (occupied posts + vacancies). A–S supplies national totals. Individual sections A through S supply the 19 sectors. Never add overlapping aggregates.
 - [Average full-time adjusted salary per employee](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_fte?geo=DE&sinceTimePeriod=2012). Germany, annual EUR, nominal. Eurostat adjusts part-time work to a full-time equivalent. These are employee earnings, not salaries advertised in vacancies.
