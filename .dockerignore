@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!analysis.py
+!verify.py
+!template.html
+!Presentation.pdf
+!Walkthrough.md
+!data/
+!data/*.json
+!data/*.csv

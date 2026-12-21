@@ -1,0 +1,1045 @@
+Agriculture | Below 3% | Q2 | Rising
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Agriculture | Below 3% | Flat or falling | Q1
+Agriculture | Below 3% | Flat or falling | Q2
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Agriculture | Below 3% | Q1 | Rising
+Agriculture | Below 3% | Flat or falling | Q2
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Agriculture | Below 3% | Q1 | Rising
+Agriculture | Below 3% | Flat or falling | Q2
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Agriculture | High | Q1 | Rising
+Agriculture | Below 3% | Flat or falling | Q2
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Agriculture | Below 3% | Flat or falling | Q1
+Agriculture | Below 3% | Q2 | Rising
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Flat or falling | Q4
+Agriculture | Below 3% | Q1 | Rising
+Agriculture | Below 3% | Q2 | Rising
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Agriculture | High | Q1 | Rising
+Agriculture | Flat or falling | High | Q2
+Agriculture | Flat or falling | High | Q3
+Agriculture | Below 3% | Flat or falling | Q4
+Agriculture | Below 3% | Q1 | Rising
+Agriculture | High | Q2 | Rising
+Agriculture | Flat or falling | High | Q3
+Agriculture | Below 3% | Flat or falling | Q4
+Agriculture | High | Q1 | Rising
+Agriculture | Flat or falling | High | Q2
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | High | Q4 | Rising
+Agriculture | High | Q1 | Rising
+Agriculture | High | Q2 | Rising
+Agriculture | Flat or falling | High | Q3
+Agriculture | High | Q4 | Rising
+Agriculture | Flat or falling | High | Q1
+Agriculture | Flat or falling | High | Q2
+Agriculture | Flat or falling | High | Q3
+Agriculture | Flat or falling | High | Q4
+Agriculture | Below 3% | Flat or falling | Q1
+Agriculture | High | Q2 | Rising
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Agriculture | High | Q1 | Rising
+Agriculture | Below 3% | Flat or falling | Q2
+Agriculture | Below 3% | Flat or falling | Q3
+Agriculture | Below 3% | Q4 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Mining | Q4 | Rising
+Below 3% | Flat or falling | Mining | Q1
+Below 3% | Mining | Q2 | Rising
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Mining | Q4 | Rising
+Below 3% | Flat or falling | Mining | Q1
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Mining | Q3 | Rising
+Below 3% | Mining | Q4 | Rising
+Below 3% | Mining | Q1 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Flat or falling | Mining | Q4
+Below 3% | Mining | Q1 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Mining | Q3 | Rising
+Below 3% | Mining | Q4 | Rising
+Below 3% | Mining | Q1 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Mining | Q4 | Rising
+Below 3% | Flat or falling | Mining | Q1
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Mining | Q3 | Rising
+Below 3% | Flat or falling | Mining | Q4
+Below 3% | Mining | Q1 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Mining | Q3 | Rising
+Below 3% | Flat or falling | Mining | Q4
+Below 3% | Mining | Q1 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Flat or falling | Mining | Q4
+Below 3% | Flat or falling | Mining | Q1
+Below 3% | Mining | Q2 | Rising
+Below 3% | Mining | Q3 | Rising
+Below 3% | Mining | Q4 | Rising
+Below 3% | Mining | Q1 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Mining | Q3 | Rising
+Below 3% | Mining | Q4 | Rising
+High | Mining | Q1 | Rising
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Mining | Q4 | Rising
+Below 3% | Flat or falling | Mining | Q1
+Below 3% | Flat or falling | Mining | Q2
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Mining | Q4 | Rising
+Below 3% | Flat or falling | Mining | Q1
+Below 3% | Mining | Q2 | Rising
+Below 3% | Flat or falling | Mining | Q3
+Below 3% | Mining | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Flat or falling | Manufacturing | Q3
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Manufacturing | Q3 | Rising
+Below 3% | Flat or falling | Manufacturing | Q4
+Below 3% | Manufacturing | Q1 | Rising
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Manufacturing | Q3 | Rising
+Below 3% | Flat or falling | Manufacturing | Q4
+Below 3% | Manufacturing | Q1 | Rising
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Manufacturing | Q3 | Rising
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Flat or falling | Manufacturing | Q3
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Flat or falling | Manufacturing | Q3
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Manufacturing | Q1 | Rising
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Manufacturing | Q3 | Rising
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Flat or falling | Manufacturing | Q3
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Manufacturing | Q3 | Rising
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Manufacturing | Q1 | Rising
+Below 3% | Manufacturing | Q2 | Rising
+Below 3% | Manufacturing | Q3 | Rising
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Manufacturing | Q1 | Rising
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Flat or falling | Manufacturing | Q3
+High | Manufacturing | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Manufacturing | Q3 | Rising
+Below 3% | Flat or falling | Manufacturing | Q4
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Flat or falling | Manufacturing | Q2
+Below 3% | Flat or falling | Manufacturing | Q3
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Flat or falling | Manufacturing | Q1
+Below 3% | Manufacturing | Q2 | Rising
+Below 3% | Flat or falling | Manufacturing | Q3
+Below 3% | Manufacturing | Q4 | Rising
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Q3 | Rising
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Energy | Q1 | Rising
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Q3 | Rising
+Below 3% | Energy | Q4 | Rising
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Q3 | Rising
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Q2 | Rising
+Below 3% | Energy | Flat or falling | Q3
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Q2 | Rising
+Below 3% | Energy | Flat or falling | Q3
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Q3 | Rising
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Energy | Q1 | Rising
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Q3 | Rising
+Below 3% | Energy | Q4 | Rising
+Below 3% | Energy | Q1 | Rising
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Q3 | Rising
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Q2 | Rising
+Below 3% | Energy | Flat or falling | Q3
+Below 3% | Energy | Q4 | Rising
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Q2 | Rising
+Below 3% | Energy | Flat or falling | Q3
+Below 3% | Energy | Q4 | Rising
+Below 3% | Energy | Q1 | Rising
+Below 3% | Energy | Q2 | Rising
+Below 3% | Energy | Flat or falling | Q3
+Below 3% | Energy | Q4 | Rising
+Below 3% | Energy | Q1 | Rising
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Q3 | Rising
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Q2 | Rising
+Below 3% | Energy | Flat or falling | Q3
+Energy | High | Q4 | Rising
+Below 3% | Energy | Flat or falling | Q1
+Below 3% | Energy | Flat or falling | Q2
+Below 3% | Energy | Flat or falling | Q3
+Below 3% | Energy | Flat or falling | Q4
+Below 3% | Flat or falling | Q2 | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Q2 | Rising | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Q2 | Rising | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Flat or falling | Q2 | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Q2 | Rising | Water and waste
+Below 3% | Q3 | Rising | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Flat or falling | Q2 | Water and waste
+Below 3% | Q3 | Rising | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Q2 | Rising | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Flat or falling | Q4 | Water and waste
+Below 3% | Q1 | Rising | Water and waste
+Below 3% | Q2 | Rising | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Flat or falling | Q2 | Water and waste
+Below 3% | Q3 | Rising | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Q2 | Rising | Water and waste
+Below 3% | Q3 | Rising | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Q1 | Rising | Water and waste
+Below 3% | Flat or falling | Q2 | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+High | Q4 | Rising | Water and waste
+Flat or falling | High | Q1 | Water and waste
+Flat or falling | High | Q2 | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Flat or falling | Q2 | Water and waste
+Below 3% | Q3 | Rising | Water and waste
+Below 3% | Flat or falling | Q4 | Water and waste
+Below 3% | Flat or falling | Q1 | Water and waste
+Below 3% | Flat or falling | Q2 | Water and waste
+Below 3% | Flat or falling | Q3 | Water and waste
+Below 3% | Q4 | Rising | Water and waste
+Construction | High | Q2 | Rising
+Construction | Flat or falling | High | Q3
+Construction | High | Q4 | Rising
+Below 3% | Construction | Flat or falling | Q1
+Below 3% | Construction | Flat or falling | Q2
+Below 3% | Construction | Q3 | Rising
+Construction | High | Q4 | Rising
+Construction | Flat or falling | High | Q1
+Construction | Flat or falling | High | Q2
+Construction | High | Q3 | Rising
+Construction | Flat or falling | High | Q4
+Construction | High | Q1 | Rising
+Construction | Flat or falling | High | Q2
+Below 3% | Construction | Flat or falling | Q3
+Construction | High | Q4 | Rising
+Construction | High | Q1 | Rising
+Construction | High | Q2 | Rising
+Construction | Flat or falling | High | Q3
+Construction | Flat or falling | High | Q4
+Construction | High | Q1 | Rising
+Construction | High | Q2 | Rising
+Construction | Flat or falling | High | Q3
+Construction | Flat or falling | High | Q4
+Construction | High | Q1 | Rising
+Construction | High | Q2 | Rising
+Construction | High | Q3 | Rising
+Construction | High | Q4 | Rising
+Construction | Flat or falling | High | Q1
+Construction | High | Q2 | Rising
+Construction | High | Q3 | Rising
+Construction | Flat or falling | High | Q4
+Construction | High | Q1 | Rising
+Construction | Flat or falling | High | Q2
+Construction | High | Q3 | Rising
+Construction | High | Q4 | Rising
+Construction | Flat or falling | High | Q1
+Construction | High | Q2 | Rising
+Construction | High | Q3 | Rising
+Construction | Flat or falling | High | Q4
+Construction | High | Q1 | Rising
+Construction | High | Q2 | Rising
+Construction | Flat or falling | High | Q3
+Construction | High | Q4 | Rising
+Construction | High | Q1 | Rising
+Construction | Flat or falling | High | Q2
+Construction | Flat or falling | High | Q3
+Construction | Flat or falling | High | Q4
+Construction | Flat or falling | High | Q1
+Construction | Flat or falling | High | Q2
+Construction | Flat or falling | High | Q3
+Construction | High | Q4 | Rising
+Construction | Flat or falling | High | Q1
+Construction | High | Q2 | Rising
+Construction | Flat or falling | High | Q3
+Construction | High | Q4 | Rising
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Flat or falling | Q3 | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Q2 | Rising | Trade
+Below 3% | Q3 | Rising | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Q1 | Rising | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Q3 | Rising | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Q3 | Rising | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Flat or falling | Q3 | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Q2 | Rising | Trade
+Below 3% | Flat or falling | Q3 | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Q3 | Rising | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Q2 | Rising | Trade
+Below 3% | Q3 | Rising | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Q3 | Rising | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Q3 | Rising | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Q1 | Rising | Trade
+High | Q2 | Rising | Trade
+Flat or falling | High | Q3 | Trade
+High | Q4 | Rising | Trade
+Flat or falling | High | Q1 | Trade
+Flat or falling | High | Q2 | Trade
+Flat or falling | High | Q3 | Trade
+High | Q4 | Rising | Trade
+Flat or falling | High | Q1 | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Flat or falling | Q3 | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q1 | Trade
+Below 3% | Flat or falling | Q2 | Trade
+Below 3% | Flat or falling | Q3 | Trade
+Below 3% | Q4 | Rising | Trade
+Below 3% | Flat or falling | Q2 | Transport
+Below 3% | Q3 | Rising | Transport
+Below 3% | Q4 | Rising | Transport
+Below 3% | Flat or falling | Q1 | Transport
+Below 3% | Q2 | Rising | Transport
+Below 3% | Q3 | Rising | Transport
+Below 3% | Flat or falling | Q4 | Transport
+Below 3% | Flat or falling | Q1 | Transport
+Below 3% | Q2 | Rising | Transport
+Below 3% | Q3 | Rising | Transport
+Below 3% | Q4 | Rising | Transport
+Below 3% | Flat or falling | Q1 | Transport
+Below 3% | Q2 | Rising | Transport
+Below 3% | Flat or falling | Q3 | Transport
+High | Q4 | Rising | Transport
+Below 3% | Flat or falling | Q1 | Transport
+Below 3% | Flat or falling | Q2 | Transport
+Below 3% | Q3 | Rising | Transport
+High | Q4 | Rising | Transport
+High | Q1 | Rising | Transport
+Flat or falling | High | Q2 | Transport
+Flat or falling | High | Q3 | Transport
+High | Q4 | Rising | Transport
+Flat or falling | High | Q1 | Transport
+High | Q2 | Rising | Transport
+High | Q3 | Rising | Transport
+High | Q4 | Rising | Transport
+Flat or falling | High | Q1 | Transport
+High | Q2 | Rising | Transport
+Flat or falling | High | Q3 | Transport
+High | Q4 | Rising | Transport
+Flat or falling | High | Q1 | Transport
+Below 3% | Flat or falling | Q2 | Transport
+Below 3% | Flat or falling | Q3 | Transport
+Below 3% | Q4 | Rising | Transport
+Below 3% | Q1 | Rising | Transport
+Below 3% | Flat or falling | Q2 | Transport
+High | Q3 | Rising | Transport
+High | Q4 | Rising | Transport
+Flat or falling | High | Q1 | Transport
+High | Q2 | Rising | Transport
+Flat or falling | High | Q3 | Transport
+High | Q4 | Rising | Transport
+Flat or falling | High | Q1 | Transport
+Flat or falling | High | Q2 | Transport
+Flat or falling | High | Q3 | Transport
+Flat or falling | High | Q4 | Transport
+Flat or falling | High | Q1 | Transport
+Below 3% | Flat or falling | Q2 | Transport
+High | Q3 | Rising | Transport
+High | Q4 | Rising | Transport
+Below 3% | Flat or falling | Q1 | Transport
+Below 3% | Flat or falling | Q2 | Transport
+High | Q3 | Rising | Transport
+Below 3% | Flat or falling | Q4 | Transport
+Flat or falling | High | Hospitality | Q2
+Flat or falling | High | Hospitality | Q3
+High | Hospitality | Q4 | Rising
+High | Hospitality | Q1 | Rising
+Flat or falling | High | Hospitality | Q2
+Flat or falling | High | Hospitality | Q3
+High | Hospitality | Q4 | Rising
+High | Hospitality | Q1 | Rising
+Flat or falling | High | Hospitality | Q2
+Flat or falling | High | Hospitality | Q3
+High | Hospitality | Q4 | Rising
+High | Hospitality | Q1 | Rising
+Flat or falling | High | Hospitality | Q2
+Flat or falling | High | Hospitality | Q3
+Flat or falling | High | Hospitality | Q4
+Flat or falling | High | Hospitality | Q1
+High | Hospitality | Q2 | Rising
+Flat or falling | High | Hospitality | Q3
+Flat or falling | High | Hospitality | Q4
+High | Hospitality | Q1 | Rising
+High | Hospitality | Q2 | Rising
+Flat or falling | High | Hospitality | Q3
+Flat or falling | High | Hospitality | Q4
+High | Hospitality | Q1 | Rising
+High | Hospitality | Q2 | Rising
+Flat or falling | High | Hospitality | Q3
+High | Hospitality | Q4 | Rising
+High | Hospitality | Q1 | Rising
+Flat or falling | High | Hospitality | Q2
+Flat or falling | High | Hospitality | Q3
+Flat or falling | High | Hospitality | Q4
+Flat or falling | High | Hospitality | Q1
+Below 3% | Flat or falling | Hospitality | Q2
+Below 3% | Hospitality | Q3 | Rising
+High | Hospitality | Q4 | Rising
+High | Hospitality | Q1 | Rising
+High | Hospitality | Q2 | Rising
+High | Hospitality | Q3 | Rising
+Flat or falling | High | Hospitality | Q4
+High | Hospitality | Q1 | Rising
+High | Hospitality | Q2 | Rising
+Flat or falling | High | Hospitality | Q3
+Flat or falling | High | Hospitality | Q4
+Flat or falling | High | Hospitality | Q1
+Flat or falling | High | Hospitality | Q2
+Flat or falling | High | Hospitality | Q3
+Flat or falling | High | Hospitality | Q4
+Flat or falling | High | Hospitality | Q1
+Flat or falling | High | Hospitality | Q2
+High | Hospitality | Q3 | Rising
+High | Hospitality | Q4 | Rising
+Flat or falling | High | Hospitality | Q1
+Below 3% | Flat or falling | Hospitality | Q2
+Below 3% | Hospitality | Q3 | Rising
+Below 3% | Hospitality | Q4 | Rising
+Below 3% | Flat or falling | Information and communication | Q2
+High | Information and communication | Q3 | Rising
+High | Information and communication | Q4 | Rising
+Flat or falling | High | Information and communication | Q1
+Below 3% | Flat or falling | Information and communication | Q2
+High | Information and communication | Q3 | Rising
+Flat or falling | High | Information and communication | Q4
+High | Information and communication | Q1 | Rising
+Flat or falling | High | Information and communication | Q2
+High | Information and communication | Q3 | Rising
+High | Information and communication | Q4 | Rising
+Flat or falling | High | Information and communication | Q1
+Flat or falling | High | Information and communication | Q2
+High | Information and communication | Q3 | Rising
+Flat or falling | High | Information and communication | Q4
+Flat or falling | High | Information and communication | Q1
+High | Information and communication | Q2 | Rising
+Flat or falling | High | Information and communication | Q3
+High | Information and communication | Q4 | Rising
+High | Information and communication | Q1 | Rising
+Flat or falling | High | Information and communication | Q2
+Flat or falling | High | Information and communication | Q3
+High | Information and communication | Q4 | Rising
+Flat or falling | High | Information and communication | Q1
+High | Information and communication | Q2 | Rising
+Flat or falling | High | Information and communication | Q3
+High | Information and communication | Q4 | Rising
+Flat or falling | High | Information and communication | Q1
+High | Information and communication | Q2 | Rising
+Flat or falling | High | Information and communication | Q3
+High | Information and communication | Q4 | Rising
+Flat or falling | High | Information and communication | Q1
+Below 3% | Flat or falling | Information and communication | Q2
+High | Information and communication | Q3 | Rising
+High | Information and communication | Q4 | Rising
+High | Information and communication | Q1 | Rising
+Flat or falling | High | Information and communication | Q2
+High | Information and communication | Q3 | Rising
+High | Information and communication | Q4 | Rising
+High | Information and communication | Q1 | Rising
+High | Information and communication | Q2 | Rising
+High | Information and communication | Q3 | Rising
+Flat or falling | High | Information and communication | Q4
+Flat or falling | High | Information and communication | Q1
+Flat or falling | High | Information and communication | Q2
+High | Information and communication | Q3 | Rising
+Flat or falling | High | Information and communication | Q4
+High | Information and communication | Q1 | Rising
+Flat or falling | High | Information and communication | Q2
+Flat or falling | High | Information and communication | Q3
+High | Information and communication | Q4 | Rising
+Flat or falling | High | Information and communication | Q1
+Flat or falling | High | Information and communication | Q2
+Below 3% | Flat or falling | Information and communication | Q3
+Below 3% | Information and communication | Q4 | Rising
+Below 3% | Finance | Q2 | Rising
+Below 3% | Finance | Flat or falling | Q3
+Below 3% | Finance | Flat or falling | Q4
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Q2 | Rising
+Below 3% | Finance | Flat or falling | Q3
+Below 3% | Finance | Q4 | Rising
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Q3 | Rising
+Below 3% | Finance | Q4 | Rising
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Q2 | Rising
+Below 3% | Finance | Flat or falling | Q3
+Below 3% | Finance | Flat or falling | Q4
+Below 3% | Finance | Q1 | Rising
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Flat or falling | Q3
+Below 3% | Finance | Q4 | Rising
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Q2 | Rising
+Below 3% | Finance | Flat or falling | Q3
+Below 3% | Finance | Q4 | Rising
+Below 3% | Finance | Q1 | Rising
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Q3 | Rising
+Below 3% | Finance | Q4 | Rising
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Q3 | Rising
+Below 3% | Finance | Flat or falling | Q4
+Below 3% | Finance | Q1 | Rising
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Flat or falling | Q3
+Below 3% | Finance | Flat or falling | Q4
+Below 3% | Finance | Q1 | Rising
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Q3 | Rising
+Below 3% | Finance | Q4 | Rising
+Finance | High | Q1 | Rising
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Q3 | Rising
+Below 3% | Finance | Q4 | Rising
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Q2 | Rising
+Finance | High | Q3 | Rising
+Finance | Flat or falling | High | Q4
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Q2 | Rising
+Below 3% | Finance | Flat or falling | Q3
+Below 3% | Finance | Flat or falling | Q4
+Below 3% | Finance | Flat or falling | Q1
+Below 3% | Finance | Flat or falling | Q2
+Below 3% | Finance | Q3 | Rising
+Below 3% | Finance | Q4 | Rising
+Below 3% | Q2 | Real estate | Rising
+Below 3% | Q3 | Real estate | Rising
+Below 3% | Q4 | Real estate | Rising
+Below 3% | Q1 | Real estate | Rising
+Below 3% | Flat or falling | Q2 | Real estate
+Below 3% | Q3 | Real estate | Rising
+Below 3% | Flat or falling | Q4 | Real estate
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Flat or falling | Q2 | Real estate
+Below 3% | Q3 | Real estate | Rising
+Below 3% | Q4 | Real estate | Rising
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Q2 | Real estate | Rising
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Q4 | Real estate | Rising
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Flat or falling | Q2 | Real estate
+Below 3% | Q3 | Real estate | Rising
+Below 3% | Flat or falling | Q4 | Real estate
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Q2 | Real estate | Rising
+Below 3% | Q3 | Real estate | Rising
+Below 3% | Flat or falling | Q4 | Real estate
+Below 3% | Q1 | Real estate | Rising
+Below 3% | Q2 | Real estate | Rising
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Q4 | Real estate | Rising
+Below 3% | Q1 | Real estate | Rising
+Below 3% | Flat or falling | Q2 | Real estate
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Flat or falling | Q4 | Real estate
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Q2 | Real estate | Rising
+Below 3% | Q3 | Real estate | Rising
+Below 3% | Flat or falling | Q4 | Real estate
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Q2 | Real estate | Rising
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Q4 | Real estate | Rising
+Below 3% | Q1 | Real estate | Rising
+High | Q2 | Real estate | Rising
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Flat or falling | Q4 | Real estate
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Q2 | Real estate | Rising
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Q4 | Real estate | Rising
+Below 3% | Flat or falling | Q1 | Real estate
+High | Q2 | Real estate | Rising
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Flat or falling | Q4 | Real estate
+Below 3% | Flat or falling | Q1 | Real estate
+Below 3% | Flat or falling | Q2 | Real estate
+Below 3% | Flat or falling | Q3 | Real estate
+Below 3% | Q4 | Real estate | Rising
+Below 3% | Flat or falling | Professional services | Q2
+Below 3% | Flat or falling | Professional services | Q3
+High | Professional services | Q4 | Rising
+Below 3% | Flat or falling | Professional services | Q1
+Below 3% | Flat or falling | Professional services | Q2
+Below 3% | Professional services | Q3 | Rising
+High | Professional services | Q4 | Rising
+Below 3% | Flat or falling | Professional services | Q1
+Below 3% | Flat or falling | Professional services | Q2
+Below 3% | Flat or falling | Professional services | Q3
+High | Professional services | Q4 | Rising
+Flat or falling | High | Professional services | Q1
+Flat or falling | High | Professional services | Q2
+Below 3% | Flat or falling | Professional services | Q3
+Below 3% | Professional services | Q4 | Rising
+Below 3% | Flat or falling | Professional services | Q1
+Below 3% | Professional services | Q2 | Rising
+Below 3% | Flat or falling | Professional services | Q3
+Below 3% | Professional services | Q4 | Rising
+High | Professional services | Q1 | Rising
+Below 3% | Flat or falling | Professional services | Q2
+Below 3% | Professional services | Q3 | Rising
+High | Professional services | Q4 | Rising
+Flat or falling | High | Professional services | Q1
+Flat or falling | High | Professional services | Q2
+High | Professional services | Q3 | Rising
+High | Professional services | Q4 | Rising
+Flat or falling | High | Professional services | Q1
+Flat or falling | High | Professional services | Q2
+Flat or falling | High | Professional services | Q3
+High | Professional services | Q4 | Rising
+Flat or falling | High | Professional services | Q1
+Below 3% | Flat or falling | Professional services | Q2
+Below 3% | Professional services | Q3 | Rising
+High | Professional services | Q4 | Rising
+High | Professional services | Q1 | Rising
+High | Professional services | Q2 | Rising
+High | Professional services | Q3 | Rising
+High | Professional services | Q4 | Rising
+High | Professional services | Q1 | Rising
+Flat or falling | High | Professional services | Q2
+High | Professional services | Q3 | Rising
+High | Professional services | Q4 | Rising
+Flat or falling | High | Professional services | Q1
+High | Professional services | Q2 | Rising
+Flat or falling | High | Professional services | Q3
+Flat or falling | High | Professional services | Q4
+Flat or falling | High | Professional services | Q1
+Flat or falling | High | Professional services | Q2
+Below 3% | Flat or falling | Professional services | Q3
+High | Professional services | Q4 | Rising
+High | Professional services | Q1 | Rising
+Flat or falling | High | Professional services | Q2
+Below 3% | Flat or falling | Professional services | Q3
+Below 3% | Professional services | Q4 | Rising
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Administrative services | High | Q1 | Rising
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Administrative services | Flat or falling | High | Q1
+Administrative services | High | Q2 | Rising
+Administrative services | Flat or falling | High | Q3
+Administrative services | High | Q4 | Rising
+Administrative services | High | Q1 | Rising
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | Flat or falling | High | Q4
+Administrative services | Flat or falling | High | Q1
+Administrative services | High | Q2 | Rising
+Administrative services | Flat or falling | High | Q3
+Administrative services | High | Q4 | Rising
+Administrative services | High | Q1 | Rising
+Administrative services | Flat or falling | High | Q2
+Administrative services | Flat or falling | High | Q3
+Administrative services | Flat or falling | High | Q4
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | Flat or falling | High | Q3
+Administrative services | High | Q4 | Rising
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | Flat or falling | High | Q3
+Administrative services | Flat or falling | High | Q4
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Administrative services | Flat or falling | High | Q1
+Administrative services | Flat or falling | High | Q2
+Administrative services | High | Q3 | Rising
+Administrative services | High | Q4 | Rising
+Below 3% | Public administration | Q2 | Rising
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Flat or falling | Public administration | Q4
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Public administration | Q2 | Rising
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Public administration | Q4 | Rising
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Public administration | Q4 | Rising
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Public administration | Q2 | Rising
+Below 3% | Public administration | Q3 | Rising
+Below 3% | Flat or falling | Public administration | Q4
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Public administration | Q4 | Rising
+Below 3% | Public administration | Q1 | Rising
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Public administration | Q4 | Rising
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Public administration | Q2 | Rising
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Public administration | Q4 | Rising
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Public administration | Q2 | Rising
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Flat or falling | Public administration | Q4
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Public administration | Q3 | Rising
+Below 3% | Public administration | Q4 | Rising
+Below 3% | Public administration | Q1 | Rising
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Public administration | Q3 | Rising
+Below 3% | Public administration | Q4 | Rising
+Below 3% | Public administration | Q1 | Rising
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Public administration | Q3 | Rising
+Below 3% | Flat or falling | Public administration | Q4
+Below 3% | Flat or falling | Public administration | Q1
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Public administration | Q3 | Rising
+Below 3% | Flat or falling | Public administration | Q4
+Below 3% | Public administration | Q1 | Rising
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Flat or falling | Public administration | Q4
+Below 3% | Public administration | Q1 | Rising
+Below 3% | Flat or falling | Public administration | Q2
+Below 3% | Flat or falling | Public administration | Q3
+Below 3% | Flat or falling | Public administration | Q4
+Below 3% | Education | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Flat or falling | Q4
+Below 3% | Education | Q1 | Rising
+Below 3% | Education | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Q4 | Rising
+Below 3% | Education | Flat or falling | Q1
+Below 3% | Education | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Q4 | Rising
+Below 3% | Education | Q1 | Rising
+Below 3% | Education | Flat or falling | Q2
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Q4 | Rising
+Below 3% | Education | Flat or falling | Q1
+Below 3% | Education | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Flat or falling | Q4
+Below 3% | Education | Q1 | Rising
+Below 3% | Education | Flat or falling | Q2
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Q4 | Rising
+Below 3% | Education | Q1 | Rising
+Below 3% | Education | Flat or falling | Q2
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Q4 | Rising
+Below 3% | Education | Q1 | Rising
+Below 3% | Education | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Flat or falling | Q4
+Below 3% | Education | Q1 | Rising
+Below 3% | Education | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Q4 | Rising
+Below 3% | Education | Flat or falling | Q1
+Below 3% | Education | Flat or falling | Q2
+Below 3% | Education | Q3 | Rising
+Education | High | Q4 | Rising
+Education | Flat or falling | High | Q1
+Education | High | Q2 | Rising
+Education | Flat or falling | High | Q3
+Education | High | Q4 | Rising
+Below 3% | Education | Flat or falling | Q1
+Education | High | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Education | High | Q4 | Rising
+Below 3% | Education | Flat or falling | Q1
+Below 3% | Education | Q2 | Rising
+Below 3% | Education | Flat or falling | Q3
+Below 3% | Education | Q4 | Rising
+Below 3% | Education | Flat or falling | Q1
+Below 3% | Education | Flat or falling | Q2
+Below 3% | Education | Q3 | Rising
+Below 3% | Education | Q4 | Rising
+Below 3% | Health and social work | Q2 | Rising
+Below 3% | Flat or falling | Health and social work | Q3
+Below 3% | Flat or falling | Health and social work | Q4
+Below 3% | Flat or falling | Health and social work | Q1
+Below 3% | Health and social work | Q2 | Rising
+Below 3% | Flat or falling | Health and social work | Q3
+Below 3% | Flat or falling | Health and social work | Q4
+Below 3% | Health and social work | Q1 | Rising
+Below 3% | Flat or falling | Health and social work | Q2
+Below 3% | Flat or falling | Health and social work | Q3
+Below 3% | Health and social work | Q4 | Rising
+Below 3% | Health and social work | Q1 | Rising
+Below 3% | Flat or falling | Health and social work | Q2
+Below 3% | Health and social work | Q3 | Rising
+Below 3% | Health and social work | Q4 | Rising
+Below 3% | Flat or falling | Health and social work | Q1
+Below 3% | Health and social work | Q2 | Rising
+Below 3% | Flat or falling | Health and social work | Q3
+Below 3% | Health and social work | Q4 | Rising
+Below 3% | Health and social work | Q1 | Rising
+Below 3% | Flat or falling | Health and social work | Q2
+Below 3% | Flat or falling | Health and social work | Q3
+Below 3% | Health and social work | Q4 | Rising
+Below 3% | Health and social work | Q1 | Rising
+Below 3% | Flat or falling | Health and social work | Q2
+Health and social work | High | Q3 | Rising
+Health and social work | High | Q4 | Rising
+Flat or falling | Health and social work | High | Q1
+Flat or falling | Health and social work | High | Q2
+Health and social work | High | Q3 | Rising
+Health and social work | High | Q4 | Rising
+Flat or falling | Health and social work | High | Q1
+Below 3% | Flat or falling | Health and social work | Q2
+Below 3% | Health and social work | Q3 | Rising
+Health and social work | High | Q4 | Rising
+Health and social work | High | Q1 | Rising
+Flat or falling | Health and social work | High | Q2
+Below 3% | Flat or falling | Health and social work | Q3
+Health and social work | High | Q4 | Rising
+Flat or falling | Health and social work | High | Q1
+Health and social work | High | Q2 | Rising
+Flat or falling | Health and social work | High | Q3
+Health and social work | High | Q4 | Rising
+Flat or falling | Health and social work | High | Q1
+Flat or falling | Health and social work | High | Q2
+Health and social work | High | Q3 | Rising
+Flat or falling | Health and social work | High | Q4
+Flat or falling | Health and social work | High | Q1
+Flat or falling | Health and social work | High | Q2
+Flat or falling | Health and social work | High | Q3
+Health and social work | High | Q4 | Rising
+Below 3% | Flat or falling | Health and social work | Q1
+Below 3% | Flat or falling | Health and social work | Q2
+Below 3% | Health and social work | Q3 | Rising
+Health and social work | High | Q4 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Flat or falling | Q4
+Arts and recreation | Below 3% | Q1 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Q3 | Rising
+Arts and recreation | Below 3% | Q4 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q1
+Arts and recreation | Below 3% | Q2 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Q4 | Rising
+Arts and recreation | Below 3% | Q1 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Q3 | Rising
+Arts and recreation | Below 3% | Q4 | Rising
+Arts and recreation | Below 3% | Q1 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Q4 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q1
+Arts and recreation | Below 3% | Q2 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Flat or falling | Q4
+Arts and recreation | Below 3% | Q1 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Flat or falling | Q4
+Arts and recreation | Below 3% | Flat or falling | Q1
+Arts and recreation | Below 3% | Q2 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Flat or falling | Q4
+Arts and recreation | Below 3% | Flat or falling | Q1
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Q3 | Rising
+Arts and recreation | Below 3% | Q4 | Rising
+Arts and recreation | Below 3% | Q1 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Q3 | Rising
+Arts and recreation | High | Q4 | Rising
+Arts and recreation | Flat or falling | High | Q1
+Arts and recreation | High | Q2 | Rising
+Arts and recreation | Flat or falling | High | Q3
+Arts and recreation | Flat or falling | High | Q4
+Arts and recreation | Below 3% | Flat or falling | Q1
+Arts and recreation | High | Q2 | Rising
+Arts and recreation | High | Q3 | Rising
+Arts and recreation | Flat or falling | High | Q4
+Arts and recreation | High | Q1 | Rising
+Arts and recreation | High | Q2 | Rising
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Flat or falling | Q4
+Arts and recreation | Below 3% | Flat or falling | Q1
+Arts and recreation | Below 3% | Flat or falling | Q2
+Arts and recreation | Below 3% | Flat or falling | Q3
+Arts and recreation | Below 3% | Q4 | Rising
+Below 3% | Other services | Q2 | Rising
+High | Other services | Q3 | Rising
+Below 3% | Flat or falling | Other services | Q4
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Other services | Q2 | Rising
+Below 3% | Other services | Q3 | Rising
+Below 3% | Flat or falling | Other services | Q4
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Other services | Q2 | Rising
+Below 3% | Flat or falling | Other services | Q3
+Below 3% | Other services | Q4 | Rising
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Flat or falling | Other services | Q2
+Below 3% | Other services | Q3 | Rising
+Below 3% | Flat or falling | Other services | Q4
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Other services | Q2 | Rising
+Below 3% | Flat or falling | Other services | Q3
+Below 3% | Flat or falling | Other services | Q4
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Other services | Q2 | Rising
+Below 3% | Flat or falling | Other services | Q3
+Below 3% | Flat or falling | Other services | Q4
+Below 3% | Other services | Q1 | Rising
+Below 3% | Other services | Q2 | Rising
+Below 3% | Other services | Q3 | Rising
+Below 3% | Other services | Q4 | Rising
+Below 3% | Other services | Q1 | Rising
+Below 3% | Flat or falling | Other services | Q2
+Below 3% | Flat or falling | Other services | Q3
+High | Other services | Q4 | Rising
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Flat or falling | Other services | Q2
+Below 3% | Flat or falling | Other services | Q3
+Below 3% | Other services | Q4 | Rising
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Flat or falling | Other services | Q2
+Below 3% | Other services | Q3 | Rising
+Below 3% | Flat or falling | Other services | Q4
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Other services | Q2 | Rising
+High | Other services | Q3 | Rising
+High | Other services | Q4 | Rising
+Flat or falling | High | Other services | Q1
+Below 3% | Flat or falling | Other services | Q2
+High | Other services | Q3 | Rising
+Flat or falling | High | Other services | Q4
+Flat or falling | High | Other services | Q1
+Below 3% | Flat or falling | Other services | Q2
+Below 3% | Flat or falling | Other services | Q3
+Below 3% | Other services | Q4 | Rising
+Below 3% | Flat or falling | Other services | Q1
+Below 3% | Other services | Q2 | Rising
+High | Other services | Q3 | Rising
+Below 3% | Flat or falling | Other services | Q4

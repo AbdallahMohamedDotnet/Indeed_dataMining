@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Germany • Vacancies and salaries</title>
+<style>
+body{margin:0;background:#f3f5f2;color:#122e43;font:17px/1.5 system-ui}header{background:#122e43;color:white}main,article{max-width:990px;margin:auto;padding:32px 5%}h1,h2{letter-spacing:-.035em;line-height:1.12}h1{font-size:clamp(34px,5vw,58px);margin:15px 0}small,header label{color:#94e9d8}select{font:inherit;padding:5px 10px;border-radius:6px;margin-left:10px}aside{display:flex;gap:8%;flex-wrap:wrap}strong{font-size:38px;display:block;color:#94e9d8}section{background:white;padding:3%;margin-bottom:24px;break-inside:avoid}img{width:100%}a{color:#00675c}td,th{text-align:left;padding:8px;border-bottom:1px solid #ddd}table{width:100%;font-size:clamp(12px,2vw,17px)}h2{font-size:29px;margin:6px 0 14px}
+</style>
+<header><article><small>DATA MINING PRACTICAL &nbsp; / &nbsp; GERMANY &nbsp; / &nbsp; 2012–2025</small>
+<h1>Job vacancies and salaries</h1>abdallah mohamed abdallah &nbsp; · &nbsp; 231050127
+<p><label>Year for the averages <select id="year"></select></label></p>
+<aside aria-live="polite"><div><strong id="jobs"></strong>Average open positions per quarter</div><div><strong id="salary"></strong>Average annual full-time adjusted salary</div></aside>
+<p>Eurostat counts open positions and measures pay for employees separately. Vacancies do not tell us how many offers employers made or what pay they advertised.</p></article></header>
+<main><nav style="margin-bottom:24px"><a href="Presentation.pdf">Presentation PDF</a> · <a href="data/">Source datasets</a> · <a href="results/">Analysis results</a> · <a href="Walkthrough.md" download>Download study guide</a></nav><section><h2>Job advertisements on Indeed Germany</h2>
+<p>Indeed’s postings index fell from 164.8 in 2022 to 119.8 in 2025. Advertised pay still rose, but average year-over-year growth slowed from 6.6% to 3.0%.</p>
+@indeed
+<p>The index averages daily seasonally adjusted postings relative to 1 February 2020 (100). Wage growth averages monthly year-over-year changes in advertised pay. These measures cover 2021–2025 independently of the year selector.</p>
+<p>Indeed Hiring Lab · <a href="https://github.com/hiring-lab/job_postings_tracker/tree/master/DE">Job Postings Index</a> · <a href="https://github.com/hiring-lab/indeed-wage-tracker">Wage Tracker</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<a href="data/Indeed_DE_postings.csv" download>Daily postings CSV</a> · <a href="data/Indeed_DE_wages.csv" download>Monthly wage growth CSV</a> · <a href="results/Indeed_DE_annual.csv" download>Annual averages CSV</a></section>
+<section><h2>Vacancies peaked in 2022</h2>Germany averaged 1.83 million open positions in 2022. By 2025 that figure had fallen 38.2%. Each bar averages four quarterly counts.<img alt="Annual vacancy bar chart" src="data:image/png;base64,@vacancies"></section>
+<section><h2>Average pay rose as openings fell</h2>Annual pay increased from €47,744 in 2022 to €56,360 in 2025. These figures use current euros, so inflation affects what employees could buy.<img alt="Nominal annual pay line chart" src="data:image/png;base64,@pay"></section>
+<section><h2>Which sectors had the most openings?</h2>Each dot represents one sector over 56 quarters. Health and social work averaged about 170,237 vacancies. Construction had fewer openings but a higher share of vacant posts.<img alt="Scatter plot comparing vacancy rates and counts in 19 sectors" src="data:image/png;base64,@sectors"></section>
+<section><h2>Can a model identify high vacancy rates?</h2>High means at least 3% of posts are vacant next quarter. Across 228 test cases in 2023–2025, repeating the current class scored 82.0%. KNN scored 83.3% and the random forest scored 85.1%.<img alt="KNN and random forest confusion matrices" src="data:image/png;base64,@matrices">KNN missed 33 of 99 high quarters. The forest missed 15 but raised 19 false alarms, compared with 5 for KNN.</section>
+<section><h2>Three Apriori rules</h2>Across 1,045 transactions, 34.2% had a high vacancy rate. Each rule asks how often a sector reached that threshold in the same quarter.
+<table><tr><th>Sector</th><th>High quarters</th><th>Support</th><th>Confidence</th><th>Lift</th></tr>
+<tr><td>Administrative services</td><td>55/55</td><td>5.26%</td><td>100%</td><td>2.93</td></tr>
+<tr><td>Construction</td><td>51/55</td><td>4.88%</td><td>92.7%</td><td>2.71</td></tr>
+<tr><td>Hospitality</td><td>50/55</td><td>4.78%</td><td>90.9%</td><td>2.66</td></tr></table>
+<p>Support measures the share of all transactions matching both conditions. Confidence measures the share within a sector. Lift divides confidence by the overall high rate.</p></section>
+Eurostat Germany &nbsp; <a href="https://ec.europa.eu/eurostat/databrowser/view/jvs_q_nace2/default/table?lang=en">Vacancies</a> · <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en">Salaries</a></main>
+<script>
+const data=@data,select=document.getElementById('year');
+for(const y of Object.keys(data).reverse())select.add(new Option(y,y));
+function show(){const row=data[select.value];document.getElementById('jobs').textContent=Math.round(row.open_posts).toLocaleString('en-US');document.getElementById('salary').textContent='€'+Math.round(row.salary_eur).toLocaleString('en-US')}
+select.onchange=show;show()
+</script></html>
