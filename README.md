@@ -1,5 +1,9 @@
 # Job vacancies and salaries in Germany
-abdallah mohamed abdallah · 231050127 · Data Mining practical
+
+**Data Mining Project · Nahda University**
+
+**Student** Abdallah Mohamed Abdallah  
+**Student ID** 231050127
 
 Open Dashboard.html in a browser. It works offline. Select a year to change the headline averages. The charts keep the full period for comparison. Open Presentation.pdf for the talk.
 
