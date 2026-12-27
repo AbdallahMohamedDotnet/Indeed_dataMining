@@ -53,18 +53,6 @@ The sample covers 2012–2025. The vacancy mean uses 56 quarterly stocks. The sa
 - transactions.txt, itemsets.csv and rules.csv trace the Apriori calculation. Read Walkthrough.md for worked examples.
 - verify.py checks the snapshot, model results, association rules and HTML output.
 
-## Team record
-The brief specifies 3–4 students and a deadline of 14 December 2026. Complete this record with actual work and add all participating names to the editable slides. Each person should explain their own contribution and understand the full workflow.
-
-| Student | ID | Contribution |
-|---|---|---|
-| abdallah mohamed abdallah | 231050127 | |
-| | | |
-| | | |
-| | | |
-
-Random forest is the additional model. Check whether your class already covered it before claiming the bonus.
-
 ## Indeed Hiring Lab datasets and references
 Both extracts cover Germany in 2021–2025. Indeed Hiring Lab publishes them under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project filters the original files by country, time and posting type, then computes annual means in results/Indeed_DE_annual.csv.
 
